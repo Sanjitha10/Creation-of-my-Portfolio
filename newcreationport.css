@@ -1,0 +1,86 @@
+.resume{
+    color: blueviolet;
+    background-color: plum;
+    text-shadow: 1px 1px 1px black;
+    text-decoration-style: wavy;
+    text-align: center;
+    padding: 15px;
+    transition-duration: 1s;
+    border-radius: 5px;
+    margin: 25px;
+    box-shadow: 4px 3px 40px 3px wheat;
+    
+}
+.resume:hover{
+    color: palevioletred;
+    background-color: darkblue;
+    text-shadow: 1px 1px 1px pink;
+    text-decoration-style: wavy;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+.git{
+    text-decoration: none;
+    color: white;
+}
+.linkdin{
+    text-decoration: none;
+    color: white;
+}
+.button1{
+    text-decoration: none;
+    border: 20px;
+    border-style: hidden;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 15px;
+    color: blueviolet;
+    background-color: plum;
+}
+.button1:hover{
+    color: palevioletred;
+    background-color: darkblue;
+    text-shadow: 1px 1px 1px pink;
+}
+.button2{
+    text-decoration: none;
+    border: 20px;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 15px;
+    color: blueviolet;
+    background-color: plum;
+}
+.button2:hover{
+    color: palevioletred;
+    background-color: darkblue;
+    text-shadow: 1px 1px 1px pink;
+}
+.name{
+    color:seagreen;
+}
+.name:hover{
+   color: yellowgreen; 
+}
+.head{
+    color: blueviolet;
+}
+.head:hover{
+    color: darkblue;
+}
+hr{
+    height:4px; 
+    background-color:black; 
+    border: 1;
+    border-style: double;
+    border-color: violet;
+}
+hr:hover{
+    background-color: darkblue;
+    border: 1;
+    border-style: double;
+    border-color: yellow;
+}
